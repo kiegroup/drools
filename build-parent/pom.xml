@@ -197,7 +197,7 @@
 
     <version.com.github.javaparser>3.27.0</version.com.github.javaparser>
 
-    <version.com.google.guava>33.5.0.jre-redhat-00002</version.com.google.guava>
+    <version.com.google.guava>33.7.2.jre-redhat-00002</version.com.google.guava>
 
     <!-- JaCoCo coverage data file location -->
     <!--suppress UnresolvedMavenProperty -->
